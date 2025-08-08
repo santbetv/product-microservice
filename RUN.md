@@ -11,12 +11,14 @@
 ### Opción A: con Maven
 
 ```bash
+mvn clean install
 mvn clean spring-boot:run
 ```
 
 ### Opción B: JAR ejecutable
 
 ```bash
+mvn clean install
 mvn clean package -DskipTests
 java -jar target/msproduct-*.jar
 ```
